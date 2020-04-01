@@ -1,1 +1,1 @@
-Welcome to the ice wiki!
+Welcome to the wiki of Ice Programming Language!
